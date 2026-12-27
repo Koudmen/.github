@@ -1,4 +1,9 @@
-# Koudmen
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banniere-readme-sombre.svg">
+    <img alt="Koudmen" src="banniere-readme-clair.svg" width="1280">
+  </picture>
+</h1>
 
 **Un orchestrateur d'agents de code, 100 % Rust.** Koudmen pilote plusieurs agents en parallèle, chacun dans son worktree Git et son conteneur, de la tâche jusqu'à la PR mergée. Pas d'Electron, pas de Docker.
 

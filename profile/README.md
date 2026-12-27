@@ -1,7 +1,7 @@
 <h1>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banniere-readme-sombre.svg">
-    <img alt="Koudmen" src="banniere-readme-clair.svg" width="1280">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Koudmen/.github/main/profile/banniere-readme-sombre.svg">
+    <img alt="Koudmen" src="https://raw.githubusercontent.com/Koudmen/.github/main/profile/banniere-readme-clair.svg" width="1280">
   </picture>
 </h1>
 
